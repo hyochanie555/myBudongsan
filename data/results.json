@@ -1,7 +1,7 @@
 {
-  "last_update": "2026-11-29 01:01",
+  "last_update": "2026-11-29 05:01",
   "battery": {
-    "percent": 29,
+    "percent": 28,
     "is_charging": false
   },
   "summary": {
@@ -5462,7 +5462,7 @@
       "ids": [
         "2664684470"
       ],
-      "status": "매물 재등록"
+      "status": "신규매물"
     },
     {
       "article_no": "2661713321",
