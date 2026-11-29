@@ -1,7 +1,7 @@
 {
-  "last_update": "2026-11-29 05:01",
+  "last_update": "2026-11-29 09:01",
   "battery": {
-    "percent": 28,
+    "percent": 26,
     "is_charging": false
   },
   "summary": {
@@ -4360,21 +4360,21 @@
       "status": "유지"
     },
     {
-      "article_no": "2664569373",
+      "article_no": "2664690335",
       "complex_name": "선암에코하이츠",
       "dong": "101동",
       "floor": "6/20",
       "price": "3억 1,500",
       "price_val": 315000000,
       "area": "81B / 59.91㎡",
-      "reg_date": "2026.11.28",
+      "reg_date": "2026.11.29",
       "cp_name": "그랑라크에코사랑공인중개사사무소",
-      "unit_hash": "NV_2664569373",
+      "unit_hash": "NV_2664690335",
       "count": 1,
       "ids": [
-        "2664569373"
+        "2664690335"
       ],
-      "status": "유지"
+      "status": "매물 재등록"
     },
     {
       "article_no": "2664567961",
