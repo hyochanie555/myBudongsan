@@ -1,7 +1,7 @@
 {
-  "last_update": "2026-11-29 09:01",
+  "last_update": "2026-11-29 11:01",
   "battery": {
-    "percent": 26,
+    "percent": 25,
     "is_charging": false
   },
   "summary": {
@@ -4496,21 +4496,21 @@
       "status": "유지"
     },
     {
-      "article_no": "2662520183",
+      "article_no": "2664698469",
       "complex_name": "울산 힐스테이트 강동",
       "dong": "103동",
       "floor": "중/32",
       "price": "3억 2,500",
       "price_val": 325000000,
       "area": "113A / 84.76㎡",
-      "reg_date": "2026.11.18",
-      "cp_name": "바른공인중개사",
-      "unit_hash": "NV_2662520183",
+      "reg_date": "2026.11.29",
+      "cp_name": "100억부동산공인중개사사무소",
+      "unit_hash": "NV_2664698469",
       "count": 1,
       "ids": [
-        "2662520183"
+        "2664698469"
       ],
-      "status": "유지"
+      "status": "매물 재등록"
     },
     {
       "article_no": "2661181140",
