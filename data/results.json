@@ -1,7 +1,7 @@
 {
-  "last_update": "2026-12-03 05:00",
+  "last_update": "2026-12-03 09:00",
   "battery": {
-    "percent": 68,
+    "percent": 67,
     "is_charging": false
   },
   "summary": {
@@ -9474,21 +9474,21 @@
       "status": "유지"
     },
     {
-      "article_no": "2662527601",
+      "article_no": "2660190435",
       "complex_name": "한강센트럴자이 1단지",
       "dong": "128동",
       "floor": "고/28",
       "price": "5억 5,000",
       "price_val": 550000000,
       "area": "112C / 84.97㎡",
-      "reg_date": "2026.11.18",
-      "cp_name": "991-9191 신안부동산공인중개사사무소",
-      "unit_hash": "NV_2662527601",
+      "reg_date": "2026.11.06",
+      "cp_name": "한강자이(981-1544)공인중개사사무소",
+      "unit_hash": "NV_2660190435",
       "count": 1,
       "ids": [
-        "2662527601"
+        "2660190435"
       ],
-      "status": "유지"
+      "status": "매물 재등록"
     },
     {
       "article_no": "2662839003",
