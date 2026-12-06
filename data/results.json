@@ -1,7 +1,7 @@
 {
-  "last_update": "2026-12-06 05:01",
+  "last_update": "2026-12-06 09:01",
   "battery": {
-    "percent": 34,
+    "percent": 32,
     "is_charging": false
   },
   "summary": {
@@ -4762,23 +4762,6 @@
       "status": "유지"
     },
     {
-      "article_no": "2665000648",
-      "complex_name": "울산 힐스테이트 강동",
-      "dong": "106동",
-      "floor": "고/28",
-      "price": "3억 3,000",
-      "price_val": 330000000,
-      "area": "113A / 84.76㎡",
-      "reg_date": "2026.11.30",
-      "cp_name": "블루마kcc공인중개사사무소",
-      "unit_hash": "NV_2665000648",
-      "count": 1,
-      "ids": [
-        "2665000648"
-      ],
-      "status": "유지"
-    },
-    {
       "article_no": "2664629651",
       "complex_name": "울산 힐스테이트 강동",
       "dong": "106동",
@@ -4930,6 +4913,25 @@
         "2664912156"
       ],
       "status": "유지"
+    },
+    {
+      "article_no": "2666254129",
+      "complex_name": "울산 힐스테이트 강동",
+      "dong": "106동",
+      "floor": "고/28",
+      "price": "3억 4,000",
+      "price_val": 340000000,
+      "area": "113A / 84.76㎡",
+      "reg_date": "2026.12.06",
+      "cp_name": "바른공인중개사",
+      "unit_hash": "NV_2666254129",
+      "count": 1,
+      "ids": [
+        "2666254129"
+      ],
+      "prev_price": "3억 3,000",
+      "price_diff": 10000000,
+      "status": "가격 인상"
     },
     {
       "article_no": "2663816630",
