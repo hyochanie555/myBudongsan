@@ -1,7 +1,7 @@
 {
-  "last_update": "2026-12-12 01:01",
+  "last_update": "2026-12-12 05:01",
   "battery": {
-    "percent": 48,
+    "percent": 47,
     "is_charging": false
   },
   "summary": {
@@ -4994,21 +4994,21 @@
       "status": "유지"
     },
     {
-      "article_no": "2666895283",
+      "article_no": "2667565928",
       "complex_name": "선암에코하이츠",
       "dong": "103동",
       "floor": "16/20",
       "price": "3억 4,000",
       "price_val": 340000000,
       "area": "81B / 59.91㎡",
-      "reg_date": "2026.12.09",
+      "reg_date": "2026.12.12",
       "cp_name": "그랑라크에코사랑공인중개사사무소",
-      "unit_hash": "NV_2666895283",
+      "unit_hash": "NV_2667565928",
       "count": 1,
       "ids": [
-        "2666895283"
+        "2667565928"
       ],
-      "status": "유지"
+      "status": "매물 재등록"
     },
     {
       "article_no": "2663816630",
@@ -5028,23 +5028,6 @@
       "status": "유지"
     },
     {
-      "article_no": "2666246554",
-      "complex_name": "울산 힐스테이트 강동",
-      "dong": "101동",
-      "floor": "중/30",
-      "price": "3억 4,500",
-      "price_val": 345000000,
-      "area": "113B / 84.96㎡",
-      "reg_date": "2026.12.07",
-      "cp_name": "강동스타힐스부동산공인중개사사무소",
-      "unit_hash": "NV_2666246554",
-      "count": 1,
-      "ids": [
-        "2666246554"
-      ],
-      "status": "유지"
-    },
-    {
       "article_no": "2666289852",
       "complex_name": "울산 힐스테이트 강동",
       "dong": "101동",
@@ -5058,6 +5041,23 @@
       "count": 1,
       "ids": [
         "2666289852"
+      ],
+      "status": "유지"
+    },
+    {
+      "article_no": "2666246554",
+      "complex_name": "울산 힐스테이트 강동",
+      "dong": "101동",
+      "floor": "중/30",
+      "price": "3억 4,500",
+      "price_val": 345000000,
+      "area": "113B / 84.96㎡",
+      "reg_date": "2026.12.07",
+      "cp_name": "강동스타힐스부동산공인중개사사무소",
+      "unit_hash": "NV_2666246554",
+      "count": 1,
+      "ids": [
+        "2666246554"
       ],
       "status": "유지"
     },
