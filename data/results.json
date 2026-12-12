@@ -1,7 +1,7 @@
 {
-  "last_update": "2026-12-12 05:01",
+  "last_update": "2026-12-12 09:01",
   "battery": {
-    "percent": 47,
+    "percent": 46,
     "is_charging": false
   },
   "summary": {
@@ -5028,23 +5028,6 @@
       "status": "유지"
     },
     {
-      "article_no": "2666289852",
-      "complex_name": "울산 힐스테이트 강동",
-      "dong": "101동",
-      "floor": "중/30",
-      "price": "3억 4,500",
-      "price_val": 345000000,
-      "area": "113B / 84.96㎡",
-      "reg_date": "2026.12.07",
-      "cp_name": "환희공인중개사사무소",
-      "unit_hash": "NV_2666289852",
-      "count": 1,
-      "ids": [
-        "2666289852"
-      ],
-      "status": "유지"
-    },
-    {
       "article_no": "2666246554",
       "complex_name": "울산 힐스테이트 강동",
       "dong": "101동",
@@ -5058,6 +5041,23 @@
       "count": 1,
       "ids": [
         "2666246554"
+      ],
+      "status": "유지"
+    },
+    {
+      "article_no": "2666289852",
+      "complex_name": "울산 힐스테이트 강동",
+      "dong": "101동",
+      "floor": "중/30",
+      "price": "3억 4,500",
+      "price_val": 345000000,
+      "area": "113B / 84.96㎡",
+      "reg_date": "2026.12.07",
+      "cp_name": "환희공인중개사사무소",
+      "unit_hash": "NV_2666289852",
+      "count": 1,
+      "ids": [
+        "2666289852"
       ],
       "status": "유지"
     },
