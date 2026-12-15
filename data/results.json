@@ -1,7 +1,7 @@
 {
-  "last_update": "2026-12-15 05:01",
+  "last_update": "2026-12-15 09:01",
   "battery": {
-    "percent": 92,
+    "percent": 91,
     "is_charging": false
   },
   "summary": {
@@ -4889,23 +4889,6 @@
       "status": "유지"
     },
     {
-      "article_no": "2667762967",
-      "complex_name": "선암에코하이츠",
-      "dong": "103동",
-      "floor": "10/20",
-      "price": "3억 3,000",
-      "price_val": 330000000,
-      "area": "81C / 59.99㎡",
-      "reg_date": "2026.12.14",
-      "cp_name": "에코공인중개사사무소",
-      "unit_hash": "NV_2667762967",
-      "count": 1,
-      "ids": [
-        "2667762967"
-      ],
-      "status": "유지"
-    },
-    {
       "article_no": "2668024596",
       "complex_name": "선암에코하이츠",
       "dong": "103동",
@@ -4919,6 +4902,23 @@
       "count": 1,
       "ids": [
         "2668024596"
+      ],
+      "status": "유지"
+    },
+    {
+      "article_no": "2667762967",
+      "complex_name": "선암에코하이츠",
+      "dong": "103동",
+      "floor": "10/20",
+      "price": "3억 3,000",
+      "price_val": 330000000,
+      "area": "81C / 59.99㎡",
+      "reg_date": "2026.12.14",
+      "cp_name": "에코공인중개사사무소",
+      "unit_hash": "NV_2667762967",
+      "count": 1,
+      "ids": [
+        "2667762967"
       ],
       "status": "유지"
     },
