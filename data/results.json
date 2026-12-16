@@ -1,7 +1,7 @@
 {
-  "last_update": "2026-12-17 01:01",
+  "last_update": "2026-12-17 05:01",
   "battery": {
-    "percent": 66,
+    "percent": 64,
     "is_charging": false
   },
   "summary": {
@@ -4632,21 +4632,21 @@
       "status": "유지"
     },
     {
-      "article_no": "2668051232",
+      "article_no": "2668532402",
       "complex_name": "선암에코하이츠",
       "dong": "106동",
       "floor": "중/20",
       "price": "3억 1,500",
       "price_val": 315000000,
       "area": "81A / 59.94㎡",
-      "reg_date": "2026.12.14",
+      "reg_date": "2026.12.17",
       "cp_name": "그랑라크에코사랑공인중개사사무소",
-      "unit_hash": "NV_2668051232",
+      "unit_hash": "NV_2668532402",
       "count": 1,
       "ids": [
-        "2668051232"
+        "2668532402"
       ],
-      "status": "유지"
+      "status": "매물 재등록"
     },
     {
       "article_no": "2668233778",
@@ -4802,38 +4802,38 @@
       "status": "유지"
     },
     {
-      "article_no": "2668052292",
+      "article_no": "2668532409",
       "complex_name": "선암에코하이츠",
       "dong": "101동",
       "floor": "중/20",
       "price": "3억 3,000",
       "price_val": 330000000,
       "area": "81C / 59.99㎡",
-      "reg_date": "2026.12.14",
+      "reg_date": "2026.12.17",
       "cp_name": "그랑라크에코사랑공인중개사사무소",
-      "unit_hash": "NV_2668052292",
+      "unit_hash": "NV_2668532409",
       "count": 1,
       "ids": [
-        "2668052292"
+        "2668532409"
       ],
-      "status": "유지"
+      "status": "매물 재등록"
     },
     {
-      "article_no": "2668041596",
+      "article_no": "2668532368",
       "complex_name": "선암에코하이츠",
       "dong": "102동",
       "floor": "6/20",
       "price": "3억 3,000",
       "price_val": 330000000,
       "area": "81A / 59.94㎡",
-      "reg_date": "2026.12.14",
-      "cp_name": "그랑라크에코사랑공인중개사사무소",
-      "unit_hash": "NV_2668041596",
+      "reg_date": "2026.12.17",
+      "cp_name": "에코공인중개사사무소",
+      "unit_hash": "NV_2668532368",
       "count": 1,
       "ids": [
-        "2668041596"
+        "2668532368"
       ],
-      "status": "유지"
+      "status": "매물 재등록"
     },
     {
       "article_no": "2668095986",
@@ -4870,23 +4870,6 @@
       "status": "유지"
     },
     {
-      "article_no": "2668024596",
-      "complex_name": "선암에코하이츠",
-      "dong": "103동",
-      "floor": "10/20",
-      "price": "3억 3,000",
-      "price_val": 330000000,
-      "area": "81B / 59.91㎡",
-      "reg_date": "2026.12.14",
-      "cp_name": "에코공인중개사사무소",
-      "unit_hash": "NV_2668024596",
-      "count": 1,
-      "ids": [
-        "2668024596"
-      ],
-      "status": "유지"
-    },
-    {
       "article_no": "2667762967",
       "complex_name": "선암에코하이츠",
       "dong": "103동",
@@ -4904,21 +4887,38 @@
       "status": "유지"
     },
     {
-      "article_no": "2668087184",
+      "article_no": "2668532365",
+      "complex_name": "선암에코하이츠",
+      "dong": "103동",
+      "floor": "10/20",
+      "price": "3억 3,000",
+      "price_val": 330000000,
+      "area": "81B / 59.91㎡",
+      "reg_date": "2026.12.17",
+      "cp_name": "에코공인중개사사무소",
+      "unit_hash": "NV_2668532365",
+      "count": 1,
+      "ids": [
+        "2668532365"
+      ],
+      "status": "매물 재등록"
+    },
+    {
+      "article_no": "2668532488",
       "complex_name": "선암에코하이츠",
       "dong": "103동",
       "floor": "20/20",
       "price": "3억 3,000",
       "price_val": 330000000,
       "area": "81A / 59.94㎡",
-      "reg_date": "2026.12.14",
+      "reg_date": "2026.12.17",
       "cp_name": "그랑라크에코사랑공인중개사사무소",
-      "unit_hash": "NV_2668087184",
+      "unit_hash": "NV_2668532488",
       "count": 1,
       "ids": [
-        "2668087184"
+        "2668532488"
       ],
-      "status": "유지"
+      "status": "매물 재등록"
     },
     {
       "article_no": "2663824965",
@@ -5125,23 +5125,6 @@
       "status": "유지"
     },
     {
-      "article_no": "2666289852",
-      "complex_name": "울산 힐스테이트 강동",
-      "dong": "101동",
-      "floor": "중/30",
-      "price": "3억 4,500",
-      "price_val": 345000000,
-      "area": "113B / 84.96㎡",
-      "reg_date": "2026.12.07",
-      "cp_name": "환희공인중개사사무소",
-      "unit_hash": "NV_2666289852",
-      "count": 1,
-      "ids": [
-        "2666289852"
-      ],
-      "status": "유지"
-    },
-    {
       "article_no": "2666246554",
       "complex_name": "울산 힐스테이트 강동",
       "dong": "101동",
@@ -5155,6 +5138,23 @@
       "count": 1,
       "ids": [
         "2666246554"
+      ],
+      "status": "유지"
+    },
+    {
+      "article_no": "2666289852",
+      "complex_name": "울산 힐스테이트 강동",
+      "dong": "101동",
+      "floor": "중/30",
+      "price": "3억 4,500",
+      "price_val": 345000000,
+      "area": "113B / 84.96㎡",
+      "reg_date": "2026.12.07",
+      "cp_name": "환희공인중개사사무소",
+      "unit_hash": "NV_2666289852",
+      "count": 1,
+      "ids": [
+        "2666289852"
       ],
       "status": "유지"
     },
