@@ -1,7 +1,7 @@
 {
-  "last_update": "2026-12-18 01:01",
+  "last_update": "2026-12-18 05:01",
   "battery": {
-    "percent": 51,
+    "percent": 49,
     "is_charging": false
   },
   "summary": {
@@ -5413,23 +5413,6 @@
       "status": "유지"
     },
     {
-      "article_no": "2668564444",
-      "complex_name": "한강센트럴자이 1단지",
-      "dong": "118동",
-      "floor": "저/28",
-      "price": "4억 7,900",
-      "price_val": 479000000,
-      "area": "112C / 84.97㎡",
-      "reg_date": "2026.12.17",
-      "cp_name": "착한부동산공인중개사사무소",
-      "unit_hash": "NV_2668564444",
-      "count": 1,
-      "ids": [
-        "2668564444"
-      ],
-      "status": "유지"
-    },
-    {
       "article_no": "2668381983",
       "complex_name": "한강센트럴자이 1단지",
       "dong": "103동",
@@ -5547,6 +5530,25 @@
         "2668390710"
       ],
       "status": "유지"
+    },
+    {
+      "article_no": "2668803277",
+      "complex_name": "한강센트럴자이 1단지",
+      "dong": "118동",
+      "floor": "저/28",
+      "price": "4억 8,000",
+      "price_val": 480000000,
+      "area": "112C / 84.97㎡",
+      "reg_date": "2026.12.18",
+      "cp_name": "행복한자이공인중개사사무소",
+      "unit_hash": "NV_2668803277",
+      "count": 1,
+      "ids": [
+        "2668803277"
+      ],
+      "prev_price": "4억 7,900",
+      "price_diff": 1000000,
+      "status": "가격 인상"
     },
     {
       "article_no": "2668315975",
@@ -5889,21 +5891,21 @@
       "status": "유지"
     },
     {
-      "article_no": "2668620784",
+      "article_no": "2668803306",
       "complex_name": "한강센트럴자이 1단지",
       "dong": "119동",
       "floor": "27/29",
       "price": "4억 9,000",
       "price_val": 490000000,
       "area": "112C / 84.97㎡",
-      "reg_date": "2026.12.17",
-      "cp_name": "참조은자이공인중개사사무소",
-      "unit_hash": "NV_2668620784",
+      "reg_date": "2026.12.18",
+      "cp_name": "행복한자이공인중개사사무소",
+      "unit_hash": "NV_2668803306",
       "count": 1,
       "ids": [
-        "2668620784"
+        "2668803306"
       ],
-      "status": "유지"
+      "status": "매물 재등록"
     },
     {
       "article_no": "2668388723",
