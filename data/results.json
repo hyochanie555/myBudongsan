@@ -1,7 +1,7 @@
 {
-  "last_update": "2026-12-19 01:01",
+  "last_update": "2026-12-19 05:01",
   "battery": {
-    "percent": 37,
+    "percent": 34,
     "is_charging": false
   },
   "summary": {
@@ -4647,21 +4647,21 @@
       "status": "유지"
     },
     {
-      "article_no": "2669008306",
+      "article_no": "2669048095",
       "complex_name": "선암에코하이츠",
       "dong": "102동",
       "floor": "6/20",
       "price": "3억 1,500",
       "price_val": 315000000,
       "area": "81A / 59.94㎡",
-      "reg_date": "2026.12.18",
-      "cp_name": "그랑라크에코사랑공인중개사사무소",
-      "unit_hash": "NV_2669008306",
+      "reg_date": "2026.12.19",
+      "cp_name": "에코공인중개사사무소",
+      "unit_hash": "NV_2669048095",
       "count": 1,
       "ids": [
-        "2669008306"
+        "2669048095"
       ],
-      "status": "유지"
+      "status": "매물 재등록"
     },
     {
       "article_no": "2668532402",
@@ -4783,21 +4783,21 @@
       "status": "유지"
     },
     {
-      "article_no": "2668514448",
+      "article_no": "2669048117",
       "complex_name": "선암에코하이츠",
       "dong": "103동",
       "floor": "15/20",
       "price": "3억 2,500",
       "price_val": 325000000,
       "area": "81B / 59.91㎡",
-      "reg_date": "2026.12.16",
+      "reg_date": "2026.12.19",
       "cp_name": "그랑라크에코사랑공인중개사사무소",
-      "unit_hash": "NV_2668514448",
+      "unit_hash": "NV_2669048117",
       "count": 1,
       "ids": [
-        "2668514448"
+        "2669048117"
       ],
-      "status": "유지"
+      "status": "매물 재등록"
     },
     {
       "article_no": "2667478671",
