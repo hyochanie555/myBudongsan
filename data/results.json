@@ -1,7 +1,7 @@
 {
-  "last_update": "2026-12-20 09:49",
+  "last_update": "2026-12-20 11:00",
   "battery": {
-    "percent": 41,
+    "percent": 97,
     "is_charging": true
   },
   "summary": {
@@ -4748,21 +4748,21 @@
       "status": "유지"
     },
     {
-      "article_no": "2669023051",
+      "article_no": "2669199802",
       "complex_name": "선암에코하이츠",
       "dong": "103동",
       "floor": "9/20",
       "price": "3억 2,000",
       "price_val": 320000000,
       "area": "81B / 59.91㎡",
-      "reg_date": "2026.12.18",
-      "cp_name": "그랑라크에코사랑공인중개사사무소",
-      "unit_hash": "NV_2669023051",
+      "reg_date": "2026.12.20",
+      "cp_name": "해봄부동산공인중개사사무소",
+      "unit_hash": "NV_2669199802",
       "count": 1,
       "ids": [
-        "2669023051"
+        "2669199802"
       ],
-      "status": "유지"
+      "status": "매물 재등록"
     },
     {
       "article_no": "2668515111",
@@ -6975,23 +6975,6 @@
       "status": "유지"
     },
     {
-      "article_no": "2664845225",
-      "complex_name": "한강센트럴자이 1단지",
-      "dong": "109동",
-      "floor": "고/28",
-      "price": "5억 1,000",
-      "price_val": 510000000,
-      "area": "112C / 84.97㎡",
-      "reg_date": "2026.11.30",
-      "cp_name": "착한부동산공인중개사사무소",
-      "unit_hash": "NV_2664845225",
-      "count": 1,
-      "ids": [
-        "2664845225"
-      ],
-      "status": "유지"
-    },
-    {
       "article_no": "2664588182",
       "complex_name": "한강센트럴자이 1단지",
       "dong": "109동",
@@ -7005,6 +6988,23 @@
       "count": 1,
       "ids": [
         "2664588182"
+      ],
+      "status": "유지"
+    },
+    {
+      "article_no": "2664845225",
+      "complex_name": "한강센트럴자이 1단지",
+      "dong": "109동",
+      "floor": "고/28",
+      "price": "5억 1,000",
+      "price_val": 510000000,
+      "area": "112C / 84.97㎡",
+      "reg_date": "2026.11.30",
+      "cp_name": "착한부동산공인중개사사무소",
+      "unit_hash": "NV_2664845225",
+      "count": 1,
+      "ids": [
+        "2664845225"
       ],
       "status": "유지"
     },
