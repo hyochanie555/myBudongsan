@@ -1,7 +1,7 @@
 {
-  "last_update": "2026-12-28 01:01",
+  "last_update": "2026-12-28 05:01",
   "battery": {
-    "percent": 88,
+    "percent": 86,
     "is_charging": false
   },
   "summary": {
@@ -5237,21 +5237,21 @@
       "status": "유지"
     },
     {
-      "article_no": "2670077378",
+      "article_no": "2670488427",
       "complex_name": "선암에코하이츠",
       "dong": "101동",
       "floor": "18/20",
       "price": "3억 5,000",
       "price_val": 350000000,
       "area": "81B / 59.91㎡",
-      "reg_date": "2026.12.24",
+      "reg_date": "2026.12.28",
       "cp_name": "에코공인중개사사무소",
-      "unit_hash": "NV_2670077378",
+      "unit_hash": "NV_2670488427",
       "count": 1,
       "ids": [
-        "2670077378"
+        "2670488427"
       ],
-      "status": "유지"
+      "status": "매물 재등록"
     },
     {
       "article_no": "2668899690",
