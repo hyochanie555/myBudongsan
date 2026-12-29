@@ -22,6 +22,7 @@ import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.FrameLayout;
 import android.widget.ProgressBar;
+import android.widget.TextView;
 import android.widget.Toast;
 
 public class MainActivity extends Activity {
@@ -39,119 +40,163 @@ public class MainActivity extends Activity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
 
-        configureSystemBars();
-
         FrameLayout root = new FrameLayout(this);
         root.setBackgroundColor(BG_NAVY);
 
-        // Explicitly pad root by system bars + display cutout + IME so content
-        // never overlaps the clock/status bar or bottom gesture bar (including Android 15 edge-to-edge).
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
-            root.setOnApplyWindowInsetsListener((view, windowInsets) -> {
-                Insets insets = windowInsets.getInsets(
-                        WindowInsets.Type.systemBars()
-                                | WindowInsets.Type.displayCutout()
-                                | WindowInsets.Type.ime()
-                );
-                view.setPadding(insets.left, insets.top, insets.right, insets.bottom);
-                return WindowInsets.CONSUMED;
+        try {
+            webView = new WebView(this);
+            webView.setBackgroundColor(BG_NAVY);
+            webView.setOverScrollMode(View.OVER_SCROLL_NEVER);
+
+            WebSettings settings = webView.getSettings();
+            settings.setJavaScriptEnabled(true);
+            settings.setDomStorageEnabled(true);
+            settings.setDatabaseEnabled(true);
+            settings.setLoadWithOverviewMode(true);
+            settings.setUseWideViewPort(true);
+            settings.setCacheMode(WebSettings.LOAD_DEFAULT);
+            settings.setTextZoom(100);
+            settings.setMixedContentMode(WebSettings.MIXED_CONTENT_NEVER_ALLOW);
+
+            progressBar = new ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal);
+            progressBar.setMax(100);
+            progressBar.setVisibility(View.VISIBLE);
+            int barHeightPx = Math.max(4, (int) (3 * getResources().getDisplayMetrics().density));
+
+            FrameLayout.LayoutParams webParams = new FrameLayout.LayoutParams(
+                    FrameLayout.LayoutParams.MATCH_PARENT,
+                    FrameLayout.LayoutParams.MATCH_PARENT
+            );
+            FrameLayout.LayoutParams progressParams = new FrameLayout.LayoutParams(
+                    FrameLayout.LayoutParams.MATCH_PARENT,
+                    barHeightPx,
+                    Gravity.TOP
+            );
+
+            root.addView(webView, webParams);
+            root.addView(progressBar, progressParams);
+
+            setContentView(root);
+            applySafeAreaInsets(root);
+            configureSystemBarsAfterAttach(root);
+
+            webView.setWebChromeClient(new WebChromeClient() {
+                @Override
+                public void onProgressChanged(WebView view, int newProgress) {
+                    if (progressBar == null) {
+                        return;
+                    }
+                    if (newProgress >= 100) {
+                        progressBar.setVisibility(View.GONE);
+                    } else {
+                        progressBar.setVisibility(View.VISIBLE);
+                        progressBar.setProgress(newProgress);
+                    }
+                }
             });
+
+            webView.setWebViewClient(new WebViewClient() {
+                @Override
+                public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
+                    Uri uri = request.getUrl();
+                    String host = uri.getHost();
+                    if (host != null && ALLOWED_HOST.equalsIgnoreCase(host)) {
+                        return false;
+                    }
+                    try {
+                        startActivity(new Intent(Intent.ACTION_VIEW, uri));
+                    } catch (Throwable ignored) {
+                    }
+                    return true;
+                }
+
+                @Override
+                public void onReceivedError(WebView view, WebResourceRequest request, WebResourceError error) {
+                    if (request != null && request.isForMainFrame()) {
+                        showOfflineFallback(view);
+                    }
+                }
+            });
+
+            if (savedInstanceState != null) {
+                webView.restoreState(savedInstanceState);
+            } else {
+                webView.loadUrl(APP_URL);
+            }
+        } catch (Throwable t) {
+            TextView errorView = new TextView(this);
+            errorView.setTextColor(Color.WHITE);
+            errorView.setBackgroundColor(BG_NAVY);
+            errorView.setGravity(Gravity.CENTER);
+            errorView.setPadding(48, 96, 48, 96);
+            errorView.setTextSize(15f);
+            errorView.setText("앱 초기화 중 오류가 발생했습니다.\n\n" + t.getClass().getSimpleName() + ": " + t.getMessage());
+            root.removeAllViews();
+            root.addView(errorView, new FrameLayout.LayoutParams(
+                    FrameLayout.LayoutParams.MATCH_PARENT,
+                    FrameLayout.LayoutParams.MATCH_PARENT
+            ));
+            setContentView(root);
+            applySafeAreaInsets(root);
+        }
+    }
+
+    private void applySafeAreaInsets(final FrameLayout root) {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+            root.setOnApplyWindowInsetsListener(new View.OnApplyWindowInsetsListener() {
+                @Override
+                public WindowInsets onApplyWindowInsets(View view, WindowInsets windowInsets) {
+                    Insets insets = windowInsets.getInsets(
+                            WindowInsets.Type.systemBars()
+                                    | WindowInsets.Type.displayCutout()
+                                    | WindowInsets.Type.ime()
+                    );
+                    view.setPadding(insets.left, insets.top, insets.right, insets.bottom);
+                    return WindowInsets.CONSUMED;
+                }
+            });
+            root.requestApplyInsets();
         } else {
             root.setFitsSystemWindows(true);
-        }
-
-        webView = new WebView(this);
-        webView.setBackgroundColor(BG_NAVY);
-        webView.setOverScrollMode(View.OVER_SCROLL_NEVER);
-
-        WebSettings settings = webView.getSettings();
-        settings.setJavaScriptEnabled(true);
-        settings.setDomStorageEnabled(true);
-        settings.setDatabaseEnabled(true);
-        settings.setLoadWithOverviewMode(true);
-        settings.setUseWideViewPort(true);
-        settings.setCacheMode(WebSettings.LOAD_DEFAULT);
-        settings.setTextZoom(100);
-        settings.setMixedContentMode(WebSettings.MIXED_CONTENT_NEVER_ALLOW);
-
-        progressBar = new ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal);
-        progressBar.setMax(100);
-        progressBar.setVisibility(View.VISIBLE);
-        int barHeightPx = Math.max(4, (int) (3 * getResources().getDisplayMetrics().density));
-
-        FrameLayout.LayoutParams webParams = new FrameLayout.LayoutParams(
-                FrameLayout.LayoutParams.MATCH_PARENT,
-                FrameLayout.LayoutParams.MATCH_PARENT
-        );
-        FrameLayout.LayoutParams progressParams = new FrameLayout.LayoutParams(
-                FrameLayout.LayoutParams.MATCH_PARENT,
-                barHeightPx,
-                Gravity.TOP
-        );
-
-        root.addView(webView, webParams);
-        root.addView(progressBar, progressParams);
-        setContentView(root);
-
-        webView.setWebChromeClient(new WebChromeClient() {
-            @Override
-            public void onProgressChanged(WebView view, int newProgress) {
-                if (newProgress >= 100) {
-                    progressBar.setVisibility(View.GONE);
-                } else {
-                    progressBar.setVisibility(View.VISIBLE);
-                    progressBar.setProgress(newProgress);
-                }
-            }
-        });
-
-        webView.setWebViewClient(new WebViewClient() {
-            @Override
-            public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
-                Uri uri = request.getUrl();
-                String host = uri.getHost();
-                if (host != null && ALLOWED_HOST.equalsIgnoreCase(host)) {
-                    return false;
-                }
-                try {
-                    startActivity(new Intent(Intent.ACTION_VIEW, uri));
-                } catch (Exception ignored) {
-                }
-                return true;
-            }
-
-            @Override
-            public void onReceivedError(WebView view, WebResourceRequest request, WebResourceError error) {
-                if (request.isForMainFrame()) {
-                    showOfflineFallback(view);
-                }
-            }
-        });
-
-        if (savedInstanceState != null) {
-            webView.restoreState(savedInstanceState);
-        } else {
-            webView.loadUrl(APP_URL);
         }
     }
 
     @SuppressWarnings("deprecation")
-    private void configureSystemBars() {
-        Window window = getWindow();
-        window.setStatusBarColor(BG_NAVY);
-        window.setNavigationBarColor(BG_NAVY);
+    private void configureSystemBarsAfterAttach(final View root) {
+        final Window window = getWindow();
+        if (window == null) {
+            return;
+        }
+        try {
+            window.setStatusBarColor(BG_NAVY);
+            window.setNavigationBarColor(BG_NAVY);
+        } catch (Throwable ignored) {
+        }
 
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
-            window.setDecorFitsSystemWindows(false);
-            WindowInsetsController controller = window.getInsetsController();
-            if (controller != null) {
-                int lightMask = WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS
-                        | WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS;
-                controller.setSystemBarsAppearance(0, lightMask);
+            try {
+                window.setDecorFitsSystemWindows(false);
+            } catch (Throwable ignored) {
             }
+            root.post(new Runnable() {
+                @Override
+                public void run() {
+                    try {
+                        WindowInsetsController controller = window.getInsetsController();
+                        if (controller != null) {
+                            int lightMask = WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS
+                                    | WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS;
+                            controller.setSystemBarsAppearance(0, lightMask);
+                        }
+                    } catch (Throwable ignored) {
+                    }
+                }
+            });
         } else {
-            View decor = window.getDecorView();
-            decor.setSystemUiVisibility(0);
+            try {
+                window.getDecorView().setSystemUiVisibility(0);
+            } catch (Throwable ignored) {
+            }
         }
     }
 

@@ -47,12 +47,12 @@ echo "4) Converting classes to DEX..."
 
 echo "5) Packaging classes.dex into APK..."
 cp "$BUILD_DIR/unsigned.apk" "$BUILD_DIR/unaligned.apk"
-(cd "$BUILD_DIR/dex" && zip -q "$BUILD_DIR/unaligned.apk" classes.dex)
+(cd "$BUILD_DIR/dex" && zip -q -0 "$BUILD_DIR/unaligned.apk" classes.dex)
 
 echo "6) Aligning APK..."
 "$BUILD_TOOLS/zipalign" -f -p 4 "$BUILD_DIR/unaligned.apk" "$BUILD_DIR/aligned.apk"
 
-KEYSTORE="${KEYSTORE_PATH:-$BUILD_DIR/mybudongsan-release.keystore}"
+KEYSTORE="${KEYSTORE_PATH:-$HOME/.mybudongsan-release.keystore}"
 KEY_ALIAS="${KEY_ALIAS:-mybudongsan}"
 KEY_PASS="${KEY_PASS:-mybudongsan2026}"
 
