@@ -46897,3 +46897,90 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 
 📊 Summary (Properties): New: 1, Price Down: 1, Price Up: 0, Re-reg: 50, Completed: 0, Expired: 0
 ✅ 완료! 390개 고유 매물 저장됨.
+[main 6425a45] Auto-update listings: 2026-12-29 13:04:01 (Local Scraper)
+ 5 files changed, 2108 insertions(+), 1957 deletions(-)
+[SYNC] Attempt 1: Pushing to GitHub... 
+To https://github.com/hyochanie555/myBudongsan.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/hyochanie555/myBudongsan.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+[WARN] Git push attempt 1 failed. Retrying in 3s... 
+[SYNC] Attempt 2: Pushing to GitHub... 
+To https://github.com/hyochanie555/myBudongsan.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/hyochanie555/myBudongsan.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+[WARN] Git push attempt 2 failed. Retrying in 3s... 
+[SYNC] Attempt 3: Pushing to GitHub... 
+To https://github.com/hyochanie555/myBudongsan.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/hyochanie555/myBudongsan.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+[WARN] Git push attempt 3 failed. Retrying in 3s... 
+[ERROR] Git push failed after 3 attempts at 2026-12-29 13:04:01 
+======================================================== 
+[RUN] Scraper started at 2026-12-29 15:01:01 
+[NET] Network is online. (Connected at attempt 1, approx *2s
+🌐 세션 초기화 접속: https://fin.land.naver.com/complexes/110798?propertyType=APT&tradeType=SALE
+
+[TARGET] 더샵동천포레스트 (ID: 110798) 수집 시작...
+  📥 페이지 1: +15건 수집 (누적: 15 / 전체 15건)
+  ✅ 원시 데이터 15개 수집 완료. 필터링 및 파싱 진행 중...
+  🎯 타겟 면적 필터 적용 후 8개 매물 확정.
+  🎯 [검증 성공] 더샵동천포레스트: 8개 매물 정상 수집 및 검증 완료.
+
+[TARGET] 울산 힐스테이트 강동 (ID: 109228) 수집 시작...
+  📥 페이지 1: +30건 수집 (누적: 30 / 전체 64건)
+  📥 페이지 2: +30건 수집 (누적: 60 / 전체 64건)
+  ⚠️ API 응답 이상: SyntaxError: Unexpected token '<', "<html><bod"... is not valid JSON. 세션 재접속...
+  📥 페이지 3: +4건 수집 (누적: 64 / 전체 64건)
+  ✅ 원시 데이터 64개 수집 완료. 필터링 및 파싱 진행 중...
+  🎯 타겟 면적 필터 적용 후 61개 매물 확정.
+  🎯 [검증 성공] 울산 힐스테이트 강동: 61개 매물 정상 수집 및 검증 완료.
+
+[TARGET] 한강센트럴자이 1단지 (ID: 108487) 수집 시작...
+  📥 페이지 1: +30건 수집 (누적: 30 / 전체 424건)
+  📥 페이지 2: +30건 수집 (누적: 60 / 전체 424건)
+  📥 페이지 3: +30건 수집 (누적: 90 / 전체 424건)
+  📥 페이지 4: +30건 수집 (누적: 120 / 전체 424건)
+  📥 페이지 5: +30건 수집 (누적: 150 / 전체 424건)
+  📥 페이지 6: +30건 수집 (누적: 180 / 전체 424건)
+  📥 페이지 7: +30건 수집 (누적: 210 / 전체 424건)
+  📥 페이지 8: +30건 수집 (누적: 240 / 전체 424건)
+  📥 페이지 9: +30건 수집 (누적: 270 / 전체 424건)
+  📥 페이지 10: +30건 수집 (누적: 300 / 전체 424건)
+  📥 페이지 11: +30건 수집 (누적: 330 / 전체 424건)
+  📥 페이지 12: +30건 수집 (누적: 360 / 전체 424건)
+  📥 페이지 13: +30건 수집 (누적: 390 / 전체 424건)
+  📥 페이지 14: +30건 수집 (누적: 420 / 전체 424건)
+  📥 페이지 15: +4건 수집 (누적: 424 / 전체 424건)
+  ✅ 원시 데이터 424개 수집 완료. 필터링 및 파싱 진행 중...
+  🎯 타겟 면적 필터 적용 후 304개 매물 확정.
+  🎯 [검증 성공] 한강센트럴자이 1단지: 304개 매물 정상 수집 및 검증 완료.
+
+[TARGET] 선암에코하이츠 (ID: 106191) 수집 시작...
+  📥 페이지 1: +30건 수집 (누적: 30 / 전체 55건)
+  ⚠️ Evaluate 실패: Page.evaluate: Execution context was destroyed, most likely because of a navigation.. 세션 재접속...
+  📥 페이지 2: +25건 수집 (누적: 55 / 전체 55건)
+  ✅ 원시 데이터 55개 수집 완료. 필터링 및 파싱 진행 중...
+  🎯 타겟 면적 필터 적용 후 18개 매물 확정.
+  🎯 [검증 성공] 선암에코하이츠: 18개 매물 정상 수집 및 검증 완료.
+  🔄 [층수 표기 변경 감지] 울산 힐스테이트 강동 103동: 저/32 ➔ 10/32 (재등록 처리)
+  🔻 [가격 인하 감지] 한강센트럴자이 1단지 107동 7/28: 4억 9,000 ➔ 4억 8,000 (-1,000만)
+  🔻 [가격 인하 감지] 한강센트럴자이 1단지 112동 3/28: 5억 2,800 ➔ 5억 1,500 (-1,300만)
+  🔄 [층수 표기 변경 감지] 한강센트럴자이 1단지 103동: 저/25 ➔ 2/25 (재등록 처리)
+
+📊 Summary (Properties): New: 2, Price Down: 2, Price Up: 0, Re-reg: 52, Completed: 0, Expired: 0
+✅ 완료! 391개 고유 매물 저장됨.
