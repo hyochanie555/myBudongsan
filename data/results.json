@@ -1,7 +1,7 @@
 {
-  "last_update": "2026-12-29 05:01",
+  "last_update": "2026-12-29 09:01",
   "battery": {
-    "percent": 75,
+    "percent": 74,
     "is_charging": false
   },
   "summary": {
@@ -11,7 +11,7 @@
     },
     "울산 힐스테이트 강동": {
       "prev": 61,
-      "today": 60
+      "today": 61
     },
     "한강센트럴자이 1단지": {
       "prev": 302,
@@ -2063,7 +2063,7 @@
         "done": 0
       },
       "2026-12-29": {
-        "total": 60,
+        "total": 61,
         "done": 0
       }
     },
@@ -4114,23 +4114,6 @@
   },
   "listings": [
     {
-      "article_no": "2664642910",
-      "complex_name": "울산 힐스테이트 강동",
-      "dong": "102동",
-      "floor": "저/32",
-      "price": "3억",
-      "price_val": 300000000,
-      "area": "113A / 84.76㎡",
-      "reg_date": "2026.11.28",
-      "cp_name": "바른공인중개사",
-      "unit_hash": "NV_2664642910",
-      "count": 1,
-      "ids": [
-        "2664642910"
-      ],
-      "status": "등록 만료"
-    },
-    {
       "article_no": "2664640257",
       "complex_name": "한강센트럴자이 1단지",
       "dong": "127동",
@@ -4333,6 +4316,23 @@
         "2665570101"
       ],
       "status": "유지"
+    },
+    {
+      "article_no": "2670772648",
+      "complex_name": "울산 힐스테이트 강동",
+      "dong": "102동",
+      "floor": "저/32",
+      "price": "3억",
+      "price_val": 300000000,
+      "area": "113A / 84.76㎡",
+      "reg_date": "2026.12.29",
+      "cp_name": "바른공인중개사",
+      "unit_hash": "NV_2670772648",
+      "count": 1,
+      "ids": [
+        "2670772648"
+      ],
+      "status": "매물 재등록"
     },
     {
       "article_no": "2666382737",
