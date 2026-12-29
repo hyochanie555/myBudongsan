@@ -78,7 +78,8 @@ git commit -m "Auto-update listings: %NOW% (Local Scraper)" >> "%LOG_FILE%" 2>&1
 set PUSH_OK=0
 for /L %%A in (1,1,3) do (
     if !PUSH_OK!==0 (
-        echo [SYNC] Attempt %%A: Pushing to GitHub... >> "%LOG_FILE%"
+        echo [SYNC] Attempt %%A: Pulling latest changes and pushing to GitHub... >> "%LOG_FILE%"
+        git pull --rebase --autostash origin main >> "%LOG_FILE%" 2>&1
         git push origin main >> "%LOG_FILE%" 2>&1
         if !errorlevel!==0 (
             set PUSH_OK=1

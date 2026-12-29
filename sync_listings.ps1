@@ -33,7 +33,8 @@ $currentTime = Get-Date -Format "yyyy-MM-dd HH:mm"
 git commit -m "Auto-update listings: $currentTime (Local Run)"
 
 # 3. Push to GitHub
-git push
+git pull --rebase --autostash origin main
+git push origin main
 
 # Check for push success
 if ($LASTEXITCODE -eq 0) {
