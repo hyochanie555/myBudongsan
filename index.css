@@ -16,6 +16,11 @@
     padding: 0;
 }
 
+html {
+    background-color: var(--bg-color);
+    overscroll-behavior-y: none;
+}
+
 body {
     font-family: 'Pretendard', sans-serif;
     background: var(--bg-color);
@@ -24,7 +29,23 @@ body {
         radial-gradient(at 100% 100%, rgba(16, 185, 129, 0.1) 0px, transparent 50%);
     color: var(--text-primary);
     min-height: 100vh;
-    padding: 2rem;
+    min-height: 100dvh;
+    padding: calc(2rem + env(safe-area-inset-top, 0px))
+        calc(2rem + env(safe-area-inset-right, 0px))
+        calc(2rem + env(safe-area-inset-bottom, 0px))
+        calc(2rem + env(safe-area-inset-left, 0px));
+}
+
+/* Fixed shield so scrolled content never slides behind the phone clock/status bar */
+.status-bar-safe-area {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: env(safe-area-inset-top, 0px);
+    background: var(--bg-color);
+    z-index: 99990;
+    pointer-events: none;
 }
 
 .app-container {
@@ -327,7 +348,10 @@ tbody tr:hover {
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 1rem;
+    padding: calc(1rem + env(safe-area-inset-top, 0px))
+        calc(1rem + env(safe-area-inset-right, 0px))
+        calc(1rem + env(safe-area-inset-bottom, 0px))
+        calc(1rem + env(safe-area-inset-left, 0px));
     -webkit-overflow-scrolling: touch;
 }
 
@@ -407,7 +431,10 @@ tbody tr {
 /* Mobile Optimization */
 @media (max-width: 768px) {
     body {
-        padding: 1rem;
+        padding: calc(1rem + env(safe-area-inset-top, 0px))
+            calc(1rem + env(safe-area-inset-right, 0px))
+            calc(1.5rem + env(safe-area-inset-bottom, 0px))
+            calc(1rem + env(safe-area-inset-left, 0px));
     }
 
     .dashboard-header {
@@ -755,10 +782,13 @@ tbody tr {
 
 @media (max-width: 768px) {
     .modal-overlay {
-        padding: 0.5rem;
+        padding: calc(0.6rem + env(safe-area-inset-top, 0px))
+            calc(0.5rem + env(safe-area-inset-right, 0px))
+            calc(0.6rem + env(safe-area-inset-bottom, 0px))
+            calc(0.5rem + env(safe-area-inset-left, 0px));
     }
     .modal-content {
-        max-height: 94vh !important;
+        max-height: calc(100dvh - 1.2rem - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)) !important;
         border-radius: 14px;
     }
     .modal-header {

@@ -678,4 +678,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Initial load
     loadData();
+
+    // Register Service Worker for PWA installability
+    if ('serviceWorker' in navigator && window.location.protocol !== 'file:') {
+        window.addEventListener('load', () => {
+            navigator.serviceWorker.register('./sw.js', { scope: './' })
+                .catch((err) => console.warn('Service worker registration skipped:', err));
+        });
+    }
 });
