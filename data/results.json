@@ -1,7 +1,7 @@
 {
-  "last_update": "2026-12-30 20:33",
+  "last_update": "2026-12-30 21:00",
   "battery": {
-    "percent": 61,
+    "percent": 87,
     "is_charging": true
   },
   "summary": {
@@ -4911,7 +4911,9 @@
       "ids": [
         "2671127716"
       ],
-      "status": "신규매물"
+      "prev_price": "3억 4,500",
+      "price_diff": -16000000,
+      "status": "가격 인하"
     },
     {
       "article_no": "2670319203",
@@ -5287,7 +5289,7 @@
       "ids": [
         "2670982562"
       ],
-      "status": "매물 재등록"
+      "status": "신규매물"
     },
     {
       "article_no": "2668981942",
