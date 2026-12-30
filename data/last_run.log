@@ -47785,3 +47785,36 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 
 📊 Summary (Properties): New: 1, Price Down: 4, Price Up: 0, Re-reg: 59, Completed: 0, Expired: 0
 ✅ 완료! 394개 고유 매물 저장됨.
+[main 9084ea2] Auto-update listings: 2026-12-30 18:03:17 (Local Scraper)
+ 5 files changed, 2029 insertions(+), 1928 deletions(-)
+[SYNC] Attempt 1: Pushing to GitHub... 
+To https://github.com/hyochanie555/myBudongsan.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/hyochanie555/myBudongsan.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+[WARN] Git push attempt 1 failed. Retrying in 3s... 
+[SYNC] Attempt 2: Pushing to GitHub... 
+To https://github.com/hyochanie555/myBudongsan.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/hyochanie555/myBudongsan.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+[WARN] Git push attempt 2 failed. Retrying in 3s... 
+[SYNC] Attempt 3: Pushing to GitHub... 
+To https://github.com/hyochanie555/myBudongsan.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/hyochanie555/myBudongsan.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+[WARN] Git push attempt 3 failed. Retrying in 3s... 
+[ERROR] Git push failed after 3 attempts at 2026-12-30 18:03:17 
