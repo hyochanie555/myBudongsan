@@ -1,8 +1,8 @@
 {
-  "last_update": "2027-01-01 13:02",
+  "last_update": "2027-01-01 15:00",
   "battery": {
-    "percent": 78,
-    "is_charging": false
+    "percent": 95,
+    "is_charging": true
   },
   "summary": {
     "더샵동천포레스트": {
